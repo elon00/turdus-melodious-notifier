@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms turdus_melodious_notifier_reentrancy_blocked
+#print axioms turdus_melodious_notifier_underpaid_rejected
+#print axioms turdus_melodious_notifier_zero_owner_rejected
+#print axioms turdus_melodious_notifier_mint_preserves_cap
+#print axioms turdus_melodious_notifier_mint_conserves_supply_diff
+end LeanVerify
